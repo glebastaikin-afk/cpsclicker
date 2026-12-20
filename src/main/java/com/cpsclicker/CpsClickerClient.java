@@ -119,7 +119,7 @@ public class CpsClickerClient implements ClientModInitializer {
     /** Добавляет в очередь n нажатий клавиши. Игра обработает их через consumeClick() в следующем тике. */
     private static void press(KeyMapping mapping, int times) {
         for (int i = 0; i < times; i++) {
-            KeyMapping.click(mapping.getKey());
+            KeyMapping.click(KeyMappingHelper.getBoundKeyOf(mapping));
         }
     }
 
