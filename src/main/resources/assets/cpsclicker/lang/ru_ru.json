@@ -1,0 +1,20 @@
+{
+  "key.category.cpsclicker.main": "CPS Clicker",
+  "key.cpsclicker.toggle": "Вкл/выкл автокликер",
+  "key.cpsclicker.settings": "Открыть настройки",
+  "key.cpsclicker.cps_up": "CPS +1.0",
+  "key.cpsclicker.cps_down": "CPS -1.0",
+  "key.cpsclicker.cps_up_fine": "CPS +0.1",
+  "key.cpsclicker.cps_down_fine": "CPS -0.1",
+  "gui.cpsclicker.cps": "CPS: %s",
+  "gui.cpsclicker.left": "Левая кнопка: %s",
+  "gui.cpsclicker.right": "Правая кнопка: %s",
+  "gui.cpsclicker.on": "ВКЛ",
+  "gui.cpsclicker.off": "ВЫКЛ",
+  "gui.cpsclicker.done": "Готово",
+  "gui.cpsclicker.title": "CPS Clicker",
+  "msg.cpsclicker.enabled": "Автокликер: ВКЛ (%s CPS)",
+  "msg.cpsclicker.disabled": "Автокликер: ВЫКЛ",
+  "msg.cpsclicker.cps": "CPS: %s",
+  "hud.cpsclicker.status": "Автокликер: %s CPS"
+}

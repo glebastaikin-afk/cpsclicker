@@ -1,0 +1,20 @@
+{
+  "key.category.cpsclicker.main": "CPS Clicker",
+  "key.cpsclicker.toggle": "Toggle auto clicker",
+  "key.cpsclicker.settings": "Open settings",
+  "key.cpsclicker.cps_up": "CPS +1.0",
+  "key.cpsclicker.cps_down": "CPS -1.0",
+  "key.cpsclicker.cps_up_fine": "CPS +0.1",
+  "key.cpsclicker.cps_down_fine": "CPS -0.1",
+  "gui.cpsclicker.cps": "CPS: %s",
+  "gui.cpsclicker.left": "Left click: %s",
+  "gui.cpsclicker.right": "Right click: %s",
+  "gui.cpsclicker.on": "ON",
+  "gui.cpsclicker.off": "OFF",
+  "gui.cpsclicker.done": "Done",
+  "gui.cpsclicker.title": "CPS Clicker",
+  "msg.cpsclicker.enabled": "Auto clicker: ON (%s CPS)",
+  "msg.cpsclicker.disabled": "Auto clicker: OFF",
+  "msg.cpsclicker.cps": "CPS: %s",
+  "hud.cpsclicker.status": "AutoClicker: %s CPS"
+}
